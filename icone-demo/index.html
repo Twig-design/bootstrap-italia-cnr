@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guida icone — sprite</title>
+  <link rel="stylesheet" href="../dist/css/bootstrap-italia.min.css">
+  <style>
+    /* Dimensione base dell'icona: regolatela a piacere */
+    .icon {
+      width: 1.5rem;
+      height: 1.5rem;
+      fill: currentColor; /* eredita il colore del testo circostante */
+      vertical-align: middle;
+    }
+    .icon-2x { width: 2rem; height: 2rem; }
+    .icon-3x { width: 3rem; height: 3rem; }
+  </style>
+</head>
+<body class="p-5">
+
+  <div class="container">
+
+    <h1>Come usare le icone dallo sprite</h1>
+    <p class="lead">
+      Le icone sono tutte nel file <code>dist/svg/sprites.svg</code>: UN solo file, 179 icone.
+      Nelle pagine si usa il tag <code>&lt;use&gt;</code> con il nome dell'icona dopo <code>#</code>.
+    </p>
+
+    <h2 class="mt-5">1. Icona semplice (grandezza e colore ereditati dal CSS)</h2>
+    <p>
+      <svg class="icon"><use href="../dist/svg/sprites.svg#it-search"></use></svg>
+      Icona <code>it-search</code> dentro un paragrafo — prende dimensione e colore dal testo.
+    </p>
+    <pre class="p-3 bg-light">&lt;svg class="icon"&gt;&lt;use href="dist/svg/sprites.svg#it-search"&gt;&lt;/use&gt;&lt;/svg&gt;</pre>
+
+    <h2 class="mt-5">2. Icona dentro un bottone</h2>
+    <button class="btn btn-primary">
+      <svg class="icon"><use href="../dist/svg/sprites.svg#it-search"></use></svg>
+      Cerca
+    </button>
+    <button class="btn btn-outline-secondary">
+      Avanti
+      <svg class="icon"><use href="../dist/svg/sprites.svg#it-arrow-right"></use></svg>
+    </button>
+
+    <h2 class="mt-5">3. Dimensioni diverse (classi di comodo)</h2>
+    <p>
+      <svg class="icon icon-2x text-primary"><use href="../dist/svg/sprites.svg#it-user"></use></svg>
+      <svg class="icon icon-3x text-success"><use href="../dist/svg/sprites.svg#it-check-circle"></use></svg>
+      <svg class="icon icon-3x text-danger"><use href="../dist/svg/sprites.svg#it-error"></use></svg>
+    </p>
+
+    <h2 class="mt-5">4. Colore con utility Bootstrap</h2>
+    <p>
+      <svg class="icon text-primary"><use href="../dist/svg/sprites.svg#it-star"></use></svg>
+      <svg class="icon text-secondary"><use href="../dist/svg/sprites.svg#it-star"></use></svg>
+      <svg class="icon text-success"><use href="../dist/svg/sprites.svg#it-star"></use></svg>
+      <svg class="icon text-danger"><use href="../dist/svg/sprites.svg#it-star"></use></svg>
+    </p>
+
+    <h2 class="mt-5">5. Attenzioni</h2>
+    <ul>
+      <li><strong>Percorso</strong>: adattate <code>href="..."</code> al path dove caricate <code>sprites.svg</code> nel vostro sito (qui è <code>../dist/svg/</code> perché la demo sta in <code>icone-demo/</code>).</li>
+      <li><strong>Stesso sito</strong>: lo sprite deve essere servito dallo stesso dominio della pagina (o con CORS abilitati). Aprendo il file con doppio click (file://) le icone NON si vedono: servitelo via HTTP, come qualsiasi asset.</li>
+      <li><strong>Accessibilità</strong>: icone decorative → <code>aria-hidden="true"</code> sul tag <code>&lt;svg&gt;</code> se servono solo a decorare; se sono l'unico contenuto di un link/bottone aggiungete <code>aria-label</code>.</li>
+      <li><strong>Multicolore</strong>: dallo sprite le icone si colorano solo in TINTA UNITA (<code>fill: currentColor</code>). Se serve un'icona multicolore o come immagine <code>&lt;img&gt;</code>, quella va richiesta separatamente come file singolo.</li>
+    </ul>
+
+    <h2 class="mt-5">Elenco nomi icone disponibili</h2>
+    <p>Apri <code>dist/svg/sprites.svg</code> in un editor di testo: ogni icona ha <code>&lt;symbol id="it-..."&gt;</code> — quel nome è quello da usare dopo <code>#</code>.</p>
+
+  </div>
+
+</body>
+</html>
