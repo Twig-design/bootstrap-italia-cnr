@@ -77,7 +77,11 @@
   // Card title styles
   .it-card-title {
     margin-top: 0;
-    margin-bottom: var(--#{$prefix}spacing-xxs);
+    margin-bottom: 10px; // spaziatura tra titolo e contenuto (Figma CNR)
+    font-size: 28px; // heading/3 (Figma CNR)
+    font-weight: var(--#{$prefix}font-weight-strong); // 700
+    line-height: 32px;
+    letter-spacing: 0;
 
     &.it-card-title-icon {
       display: flex;
@@ -220,16 +224,24 @@
 
     // Card subtitle or event timeframe
     .it-card-subtitle {
-      margin-bottom: var(--#{$prefix}spacing-xxs);
-      font-size: var(--#{$prefix}heading-5-font-size);
-      font-weight: var(--#{$prefix}font-weight-solid);
-      line-height: var(--#{$prefix}font-leading-2);
+      margin-bottom: 10px; // spaziatura tra sottotitolo e contenuto (Figma CNR)
+      color: var(--#{$prefix}color-text-primary-hover); // #0059B3 (Figma CNR)
+      font-size: 20px; // heading/5 (Figma CNR)
+      font-weight: var(--#{$prefix}font-weight-solid); // 600
+      line-height: 24px;
+      letter-spacing: 0;
     }
 
     // Card description
     .it-card-text {
+      margin-top: 0; // annulla lo stack spacing tipografico globale dentro la card
       font-size: var(--#{$prefix}card-text-font-size);
-      line-height: var(--#{$prefix}body-leading);
+      line-height: $body-leading; // 24px fisso (Figma CNR), non varia su desktop
+      letter-spacing: 0.01em; // letter spacing 1% (Figma CNR)
+
+      + .it-card-text {
+        margin-top: 24px; // paragraph spacing (Figma CNR)
+      }
 
       &:last-child {
         margin-bottom: 0;
@@ -279,11 +291,13 @@
 
       .it-card-profile-content {
         .it-card-profile-name {
+          margin-top: 0; // annulla lo stack spacing tipografico globale dentro la card
           margin-bottom: var(--#{$prefix}spacing-3xs);
         }
 
         .it-card-profile-role,
         .it-card-profile-type {
+          margin-top: 0; // annulla lo stack spacing tipografico globale dentro la card
           margin-bottom: 0;
           font-size: var(--#{$prefix}label-font-size);
           font-weight: var(--#{$prefix}font-weight-solid);
@@ -369,7 +383,7 @@
     display: block;
     width: calc(100% + (2 * var(--#{$prefix}card-spacing-x))); // full width including padding area
     margin-right: calc(-1 * var(--#{$prefix}card-spacing-x)); // negative margin to compensate padding
-    margin-bottom: calc(0.5 * var(--#{$prefix}card-spacing-y)); // spacing between image and content
+    margin-bottom: var(--#{$prefix}card-spacing-y); // spacing between image and content
     margin-left: calc(-1 * var(--#{$prefix}card-spacing-x)); // negative margin to compensate padding
     overflow: hidden;
   }
@@ -385,12 +399,8 @@
       display: block;
       height: var(--#{$prefix}card-border-top-width);
       background: var(--#{$prefix}card-border-top-color);
-    }
-
-    &.rounded {
-      &::after {
-        border-radius: var(--#{$prefix}card-border-radius-inner) var(--#{$prefix}card-border-radius-inner) 0 0;
-      }
+      // Segue il border radius della card (angoli superiori)
+      border-radius: var(--#{$prefix}card-border-radius-inner) var(--#{$prefix}card-border-radius-inner) 0 0;
     }
 
     // Border Top Color
@@ -443,15 +453,17 @@
         max-width: 100%;
 
         .it-card-profile-name {
+          margin-top: 0; // annulla lo stack spacing tipografico globale dentro la card
           margin-bottom: var(--#{$prefix}spacing-3xs);
         }
 
         .it-card-profile-role,
-        .it-card-place-type {
+        .it-card-profile-type {
+          margin-top: 0; // annulla lo stack spacing tipografico globale dentro la card
+          margin-bottom: 0;
           font-weight: var(--#{$prefix}font-weight-solid);
           font-size: var(--#{$prefix}body-font-size);
           line-height: var(--#{$prefix}font-leading-5);
-          margin-bottom: 0;
         }
       }
       /* stylelint-disable-next-line no-duplicate-selectors */

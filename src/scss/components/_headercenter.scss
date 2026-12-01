@@ -164,11 +164,11 @@
   .it-brand-logo {
     display: block;
     width: auto;
-    height: 2.5rem;
+    max-height: 2.5rem;
     max-width: 100%;
 
     @include media-breakpoint-up(lg) {
-      height: 2.9375rem; // 47px — matches CNR logo SVG
+      max-height: 2.9375rem; // 47px — matches CNR logo SVG
     }
   }
 }
