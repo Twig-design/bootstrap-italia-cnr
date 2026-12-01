@@ -47,7 +47,7 @@ Il **PIN** ha tre varianti di colore:
           <div class="pin-text"><span>maggio {{'now' | date: "%Y"}}</span></div>
         </h3>
         <!--start it-card-->
-        <article class="it-card it-card-image rounded shadow-sm border">
+        <article class="it-card it-card-image rounded shadow-sm">
           <!--card first child is the title (link)-->
           <h4 class="it-card-title no_toc">
             <a href="#">Titolo del contenuto</a>
@@ -81,7 +81,7 @@ Il **PIN** ha tre varianti di colore:
           <div class="pin-text"><span>giugno {{'now' | date: "%Y"}}</span></div>
         </h3>
         <!--start it-card-->
-        <article class="it-card rounded shadow-sm border">
+        <article class="it-card rounded shadow-sm">
           <!--card first child is the title (link)-->
           <h4 class="it-card-title no_toc">
             <a href="#">Titolo del contenuto</a>
@@ -107,7 +107,7 @@ Il **PIN** ha tre varianti di colore:
           <div class="pin-text"><span>luglio {{'now' | date: "%Y"}}</span></div>
         </h3>
         <!--start it-card-->
-        <article class="it-card rounded shadow-sm border">
+        <article class="it-card rounded shadow-sm">
           <!--card first child is the title (link)-->
           <h4 class="it-card-title no_toc">
             <a href="#">Titolo del contenuto</a>
@@ -134,7 +134,7 @@ Il **PIN** ha tre varianti di colore:
           <div class="pin-text"><span>agosto {{'now' | date: "%Y"}}</span></div>
         </h3>
         <!--start it-card-->
-        <article class="it-card rounded shadow-sm border">
+        <article class="it-card rounded shadow-sm">
           <!--card first child is the title (link)-->
           <h4 class="it-card-title no_toc">
             <a href="#">Titolo del contenuto</a>
@@ -160,7 +160,7 @@ Il **PIN** ha tre varianti di colore:
           <div class="pin-text"><span>settembre {{'now' | date: "%Y"}}</span></div>
         </h3>
         <!--start it-card-->
-        <article class="it-card it-card-image rounded shadow-sm border">
+        <article class="it-card it-card-image rounded shadow-sm">
           <!--card first child is the title (link)-->
           <h4 class="it-card-title no_toc">
             <a href="#">Titolo del contenuto</a>
@@ -194,7 +194,7 @@ Il **PIN** ha tre varianti di colore:
           <div class="pin-text"><span>ottobre {{'now' | date: "%Y"}}</span></div>
         </h3>
         <!--start it-card-->
-        <article class="it-card it-card-inline it-card-inline-mini it-card-image rounded shadow-sm border">
+        <article class="it-card it-card-inline it-card-inline-mini it-card-image rounded shadow-sm">
           <!--card first child is all the card content: title (link) + footer -->
           <div class="it-card-inline-content">
             <h4 class="it-card-title h4 no_toc">
@@ -228,7 +228,7 @@ Il **PIN** ha tre varianti di colore:
           <div class="pin-text"><span>novembre {{'now' | date: "%Y"}}</span></div>
         </h3>
         <!--start it-card-->
-        <article class="it-card it-card-inline it-card-inline-mini it-card-inline-reverse it-card-image rounded shadow-sm border mb-3 mb-md-4">
+        <article class="it-card it-card-inline it-card-inline-mini it-card-inline-reverse it-card-image rounded shadow-sm mb-3 mb-md-4">
           <!--card first child is all the card content: title (link) + footer -->
           <div class="it-card-inline-content">
             <h4 class="it-card-title h4 no_toc">
@@ -638,7 +638,7 @@ Usa la classe `.timeline-point-align-top` sull'elemento `.timeline-point` per fi
     <div class="point-content">
      <div class="row g-0">
       <div class="col-lg-9">
-          <div class="it-card rounded shadow-sm border bg-white it-card-border-top it-card-border-top-secondary">
+          <div class="it-card rounded shadow-sm bg-white it-card-border-top it-card-border-top-secondary">
             <h4 class="it-card-title h5 no_toc">Apertura iscrizioni</h4>
             <div class="it-card-body">
               <p class="it-card-text mb-0">Inizio del periodo per presentare la domanda di iscrizione all'asilo.</p>
@@ -662,7 +662,7 @@ Usa la classe `.timeline-point-align-top` sull'elemento `.timeline-point` per fi
     <div class="point-content">
       <div class="row g-0">
         <div class="col-lg-9">
-          <div class="it-card rounded shadow-sm border bg-white it-card-border-top it-card-border-top-secondary">
+          <div class="it-card rounded shadow-sm bg-white it-card-border-top it-card-border-top-secondary">
             <h4 class="it-card-title h5 no_toc">Termine presentazione domande</h4>
           </div>
         </div>
@@ -683,7 +683,7 @@ Usa la classe `.timeline-point-align-top` sull'elemento `.timeline-point` per fi
     <div class="point-content">
       <div class="row g-0">
         <div class="col-lg-9">
-          <div class="it-card rounded shadow-sm border bg-white it-card-border-top it-card-border-top-secondary">
+          <div class="it-card rounded shadow-sm bg-white it-card-border-top it-card-border-top-secondary">
             <h4 class="it-card-title h5 no_toc">Pubblicazione graduatorie</h4>
             <div class="it-card-body">
               <p class="it-card-text mb-0">Pubblicazione delle graduatorie provvisorie sul sito istituzionale.</p>
@@ -707,7 +707,7 @@ Usa la classe `.timeline-point-align-top` sull'elemento `.timeline-point` per fi
     <div class="point-content">
       <div class="row g-0">
         <div class="col-lg-9">
-          <div class="it-card rounded shadow-sm border bg-white it-card-border-top it-card-border-top-secondary">
+          <div class="it-card rounded shadow-sm bg-white it-card-border-top it-card-border-top-secondary">
             <h4 class="it-card-title h5 no_toc">Perfezionamento domande</h4>
             <div class="it-card-body">
               <p class="it-card-text mb-0">Termine ultimo per la conferma dell'iscrizione e il pagamento della quota. Fino al secondo o anche anche terzo riga utile per ulteriori istruzioni relative a questa scadenza. Se diventa così lungo bene avere la data allineaata al to.</p>
@@ -745,7 +745,7 @@ Per fissare verticalmente il punto dell'elenco all'inizio del contenuto usa la c
       <div class="row g-0">
         <div class="col-lg-7">
           <!--start it-card-->
-          <article class="it-card rounded shadow-sm border">
+          <article class="it-card rounded shadow-sm">
             <h4 class="it-card-title no_toc">
               <a href="#">Titolo del contenuto</a>
             </h4>
@@ -775,7 +775,7 @@ Per fissare verticalmente il punto dell'elenco all'inizio del contenuto usa la c
       <div class="row g-0">
         <div class="col-lg-7">
           <!--start it-card-->
-          <article class="it-card it-card-inline it-card-inline-mini it-card-image rounded shadow-sm border">
+          <article class="it-card it-card-inline it-card-inline-mini it-card-image rounded shadow-sm">
             <div class="it-card-inline-content">
               <h4 class="it-card-title h4 no_toc">
                 <a href="#">Titolo contenuto editoriale</a>
@@ -814,7 +814,7 @@ Per fissare verticalmente il punto dell'elenco all'inizio del contenuto usa la c
       <div class="row g-0">
         <div class="col-lg-7">
           <!--start it-card-->
-          <article class="it-card it-card-inline it-card-inline-mini it-card-inline-reverse it-card-image rounded shadow-sm border">
+          <article class="it-card it-card-inline it-card-inline-mini it-card-inline-reverse it-card-image rounded shadow-sm">
             <div class="it-card-inline-content">
               <h4 class="it-card-title h4 no_toc">
                 <a href="#">Titolo contenuto editoriale</a>
@@ -853,7 +853,7 @@ Per fissare verticalmente il punto dell'elenco all'inizio del contenuto usa la c
       <div class="row g-0">
         <div class="col-lg-7">
           <!--start it-card-->
-          <article class="it-card it-card-image rounded shadow-sm border">
+          <article class="it-card it-card-image rounded shadow-sm">
             <h4 class="it-card-title no_toc">
               <a href="#">Titolo del contenuto</a>
             </h4>

@@ -16,7 +16,9 @@
 
 .it-card {
   --#{$prefix}card-background: var(--#{$prefix}color-background-inverse); // Controls the card background color, using color tokens
-  --#{$prefix}card-border-color: var(--#{$prefix}color-border-subtle); // Controls the card border color, using color tokens
+  --#{$prefix}card-border-color: var(
+    --#{$prefix}color-border-primary-lighter
+  ); // Controls the card border color, using color tokens (PrimaryBlue/50 per Figma CNR)
   --#{$prefix}card-border-radius: 24px; // Controls the outer border radius of the card (24px per CNR design)
   --#{$prefix}card-border-radius-inner: calc(
     var(--#{$prefix}card-border-radius) - var(--#{$prefix}card-border-outside-width)
@@ -64,7 +66,9 @@
   word-break: break-word;
   overflow-wrap: break-word;
   background-clip: border-box;
+  border: var(--#{$prefix}border-base) solid var(--#{$prefix}card-border-color); // 1px solid PrimaryBlue/50 (Figma CNR)
   border-radius: var(--#{$prefix}card-border-radius);
+  box-shadow: var(--#{$prefix}shadow-s); // shadow-s: 0 0 4px 0 rgba(0, 47, 95, 0.15) (Figma CNR)
 
   &.rounded {
     border-radius: var(--#{$prefix}card-border-radius) !important;
@@ -340,9 +344,6 @@
   // Card image responsive wrapper and a11y DOM order hack
   /* stylelint-disable-next-line no-duplicate-selectors */
   &.it-card-image {
-    @include border-top-radius(var(--#{$prefix}card-border-radius-inner));
-    @include border-bottom-radius(var(--#{$prefix}card-border-radius-inner));
-
     // Reset margin because of '.ratio' positioning
     figure {
       margin-bottom: 0;
@@ -350,22 +351,15 @@
 
     .it-card-image-wrapper {
       order: -1;
+      // Immagine sopra: radius card su tutti gli angoli tranne bottom-right (Figma CNR)
+      border-radius: var(--#{$prefix}card-border-radius-inner) var(--#{$prefix}card-border-radius-inner) 0 var(--#{$prefix}card-border-radius-inner);
     }
 
-    &.rounded {
-      .it-card-image-wrapper img {
-        border-top-left-radius: var(--#{$prefix}card-border-radius-inner);
-        border-top-right-radius: var(--#{$prefix}card-border-radius-inner);
-      }
-
-      &.it-card-border-top {
-        .it-card-image-wrapper {
-          &:first-child,
-          &:nth-child(2) {
-            border-top-left-radius: 0;
-            border-top-right-radius: 0;
-          }
-        }
+    // Con la fascia colorata in cima l'immagine non segue il radius superiore
+    &.it-card-border-top {
+      .it-card-image-wrapper {
+        border-top-left-radius: 0;
+        border-top-right-radius: 0;
       }
     }
   }
@@ -557,19 +551,23 @@
         height: 100%;
       }
 
-      &.rounded {
-        .it-card-image-wrapper img {
-          border-top-right-radius: 0;
-          border-bottom-left-radius: var(--#{$prefix}card-border-radius-inner);
+      // Immagine laterale a sinistra: radius card sul lato sinistro, 0 a destra (Figma CNR)
+      &.it-card-inline-mini .it-card-image-wrapper {
+        border-radius: var(--#{$prefix}card-border-radius-inner) 0 0 var(--#{$prefix}card-border-radius-inner);
+      }
+
+      &.it-card-inline-mini.it-card-inline-reverse .it-card-image-wrapper {
+        border-radius: 0 var(--#{$prefix}card-border-radius-inner) var(--#{$prefix}card-border-radius-inner) 0;
+      }
+
+      // Inline standard: laterale solo da md in su (su mobile l'immagine sta sopra)
+      @include media-breakpoint-up(md) {
+        &:not(.it-card-inline-mini) .it-card-image-wrapper {
+          border-radius: var(--#{$prefix}card-border-radius-inner) 0 0 var(--#{$prefix}card-border-radius-inner);
         }
 
-        &.it-card-inline-reverse {
-          .it-card-image-wrapper img {
-            border-top-left-radius: 0;
-            border-top-right-radius: var(--#{$prefix}card-border-radius-inner);
-            border-bottom-left-radius: 0;
-            border-bottom-right-radius: var(--#{$prefix}card-border-radius-inner);
-          }
+        &:not(.it-card-inline-mini).it-card-inline-reverse .it-card-image-wrapper {
+          border-radius: 0 var(--#{$prefix}card-border-radius-inner) var(--#{$prefix}card-border-radius-inner) 0;
         }
       }
     }

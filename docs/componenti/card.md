@@ -24,7 +24,7 @@ Le classi legacy di Bootstrap `.card` sono ora deprecate ma **saranno mantenute 
 
 ```html
 <!-- Card base minimal -->
-<article class="it-card rounded shadow-sm border">
+<article class="it-card rounded shadow-sm">
   <h3 class="it-card-title">
     <a href="#">Titolo del contenuto</a>
   </h3>
@@ -45,7 +45,7 @@ Esempio base con immagine, descrizione e data:
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -107,7 +107,7 @@ La struttura dei metadati include:
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-image it-card-height-full rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -136,7 +136,7 @@ La struttura dei metadati include:
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-image it-card-height-full rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -174,7 +174,7 @@ La struttura dei metadati include:
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -228,7 +228,7 @@ Per indicare l'autore del contenuto, usa l'elemento semantico `address` con clas
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-image it-card-height-full rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title it-card-title-icon no_toc">
         <a href="#">Titolo contenuto featured <span class="visually-hidden">(link esterno su piattaforma XYZ)</span>
@@ -262,7 +262,7 @@ Per indicare l'autore del contenuto, usa l'elemento semantico `address` con clas
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-image it-card-height-full rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title it-card-title-icon no_toc">
         <a href="#">Titolo contenuto featured <span class="visually-hidden">(link esterno su Designers Italia)</span>
@@ -306,7 +306,7 @@ Per indicare l'autore del contenuto, usa l'elemento semantico `address` con clas
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title it-card-title-icon no_toc">
         <a href="#">Titolo contenuto featured <span class="visually-hidden">(link esterno)</span>
@@ -348,7 +348,7 @@ Per invertire solamente l'ordine visivo tra destra e sinistra, applica la classe
 <div class="row">
   <div class="col-12 col-md-12 col-lg-12 col-xl-10 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-inline it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-inline it-card-image rounded shadow-sm">
      <!--card first child is all the card content: title (link) + body + footer -->
       <div class="it-card-inline-content">
         <h3 class="it-card-title no_toc">
@@ -379,7 +379,7 @@ Per invertire solamente l'ordine visivo tra destra e sinistra, applica la classe
 <div class="row">
   <div class="col-12 col-md-12 col-lg-12 col-xl-10 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-inline it-card-inline-reverse it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-inline it-card-inline-reverse it-card-image rounded shadow-sm">
      <!--card first child is all the card content: title (link) + body + footer -->
       <div class="it-card-inline-content">
         <h3 class="it-card-title no_toc">
@@ -422,7 +422,7 @@ Consigliamo di non aggiungere altri contenuti oltre al titolo (da mantenere brev
 <div class="row">
   <div class="col-12 col-md-6 mb-3 mb-md-4 ">
     <!--start it-card-->
-    <article class="it-card it-card-inline it-card-inline-mini it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-inline it-card-inline-mini it-card-image rounded shadow-sm">
      <!--card first child is all the card content: title (link) + footer -->
       <div class="it-card-inline-content">
         <h3 class="it-card-title h4 no_toc">
@@ -448,7 +448,7 @@ Consigliamo di non aggiungere altri contenuti oltre al titolo (da mantenere brev
   </div>
   <div class="col-12 col-md-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-inline it-card-inline-mini it-card-inline-reverse it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-inline it-card-inline-mini it-card-inline-reverse it-card-image rounded shadow-sm">
      <!--card first child is all the card content: title (link) + footer -->
       <div class="it-card-inline-content">
         <h3 class="it-card-title h4 no_toc">
@@ -513,7 +513,7 @@ Ricorda di usare:
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image it-card-height-full rounded border shadow-sm mb-3">
+    <article class="it-card it-card-image it-card-height-full rounded shadow-sm mb-3">
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo evento</a>
       </h3>
@@ -542,7 +542,7 @@ Ricorda di usare:
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image it-card-height-full rounded border shadow-sm mb-3">
+    <article class="it-card it-card-image it-card-height-full rounded shadow-sm mb-3">
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo evento</a>
       </h3>
@@ -567,7 +567,7 @@ Ricorda di usare:
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded border shadow-sm mb-3">
+    <article class="it-card rounded shadow-sm mb-3">
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo evento</a>
       </h3>
@@ -598,7 +598,7 @@ L'immagine segue questo contenitore. Per invertire l'ordine visivo, usa la class
 <div class="row">
   <div class="col-12 col-md-12 col-lg-12 col-xl-10 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-inline it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-inline it-card-image rounded shadow-sm">
      <!--card first child is all the card content: title (link) + body + footer -->
       <div class="it-card-inline-content">
         <h3 class="it-card-title no_toc">
@@ -633,7 +633,7 @@ L'immagine segue questo contenitore. Per invertire l'ordine visivo, usa la class
 <div class="row">
   <div class="col-12 col-md-12 col-lg-12 col-xl-10 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-inline it-card-inline-reverse it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-inline it-card-inline-reverse it-card-image rounded shadow-sm">
      <!--card first child is all the card content: title (link) + body + footer -->
       <div class="it-card-inline-content">
         <h3 class="it-card-title no_toc">
@@ -685,7 +685,7 @@ Negli esempi non abbiamo usato il `target` del link per favorire la normale navi
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-image it-card-height-full rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title it-card-title-icon no_toc">
         <a href="#">Titolo contenuto video
@@ -718,7 +718,7 @@ Negli esempi non abbiamo usato il `target` del link per favorire la normale navi
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-image it-card-height-full rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title it-card-title-icon no_toc">
         <a href="#">Titolo contenuto video
@@ -760,7 +760,7 @@ Negli esempi non abbiamo usato il `target` del link per favorire la normale navi
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title it-card-title-icon no_toc">
         <a href="#">Titolo contenuto audio
@@ -785,7 +785,7 @@ Negli esempi non abbiamo usato il `target` del link per favorire la normale navi
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title it-card-title-icon no_toc">
         <a href="#">Titolo contenuto audio
@@ -829,7 +829,7 @@ Usa le stesse regole delle card inline standard per struttura e inversione dell'
 <div class="row">
   <div class="col-12 col-md-12 col-lg-12 col-xl-10 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-inline it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-inline it-card-image rounded shadow-sm">
      <!--card first child is all the card content: title (link) + body + footer -->
       <div class="it-card-inline-content">
         <h3 class="it-card-title it-card-title-icon no_toc">
@@ -864,7 +864,7 @@ Usa le stesse regole delle card inline standard per struttura e inversione dell'
 <div class="row">
   <div class="col-12 col-md-12 col-lg-12 col-xl-10 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-inline it-card-inline-reverse it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-inline it-card-inline-reverse it-card-image rounded shadow-sm">
      <!--card first child is all the card content: title (link) + body + footer -->
       <div class="it-card-inline-content">
         <h3 class="it-card-title it-card-title-icon no_toc">
@@ -944,7 +944,7 @@ Ricorda di usare:
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-height-full rounded border shadow-sm mb-3">
+    <article class="it-card it-card-height-full rounded shadow-sm mb-3">
       <h4 class="it-card-title no_toc">
         <a href="#">Titolo del servizio</a>
       </h4>
@@ -961,7 +961,7 @@ Ricorda di usare:
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-height-full rounded border shadow-sm mb-3">
+    <article class="it-card it-card-height-full rounded shadow-sm mb-3">
       <h4 class="it-card-title no_toc">
         <a href="#">Titolo del servizio</a>
       </h4>
@@ -985,7 +985,7 @@ Ricorda di usare:
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-height-full rounded border shadow-sm mb-3">
+    <article class="it-card it-card-height-full rounded shadow-sm mb-3">
       <h4 class="it-card-title no_toc">
         <a href="#">Titolo del bando</a>
       </h4>
@@ -1020,7 +1020,7 @@ Per creare un ulteriore spazio dedicato a **collegamenti o pulsanti secondari**,
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded border shadow-sm mb-3">
+    <article class="it-card rounded shadow-sm mb-3">
       <h4 class="it-card-title it-card-title-icon no_toc">
         <a href="#">Titolo del documento
           <div class="it-card-title-icon-wrapper">
@@ -1041,7 +1041,7 @@ Per creare un ulteriore spazio dedicato a **collegamenti o pulsanti secondari**,
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded border shadow-sm mb-3">
+    <article class="it-card rounded shadow-sm mb-3">
       <h4 class="it-card-title it-card-title-icon no_toc">
         <a href="#">Titolo del documento
           <div class="it-card-title-icon-wrapper">
@@ -1069,7 +1069,7 @@ Per creare un ulteriore spazio dedicato a **collegamenti o pulsanti secondari**,
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded border shadow-sm mb-3">
+    <article class="it-card rounded shadow-sm mb-3">
       <h4 class="it-card-title it-card-title-icon no_toc">
         <a href="#">Titolo del file allegato <span class="visually-hidden">(Formato ODT, 200Kb)</span>
           <div class="it-card-title-icon-wrapper">
@@ -1106,7 +1106,7 @@ Negli esempi abbiamo utilizzato il tag `h4` per i titoli `.it-card-profile-name`
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-profile it-card-height-full rounded shadow-sm border ">
+    <article class="it-card it-card-profile it-card-height-full rounded shadow-sm ">
       <div class="it-card-profile-header">
         <div class="it-card-profile-content">
           <h4 class="it-card-profile-name no_toc">
@@ -1123,7 +1123,7 @@ Negli esempi abbiamo utilizzato il tag `h4` per i titoli `.it-card-profile-name`
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-profile it-card-height-full it-card-border-top it-card-border-top-secondary rounded shadow-sm border">
+    <article class="it-card it-card-profile it-card-height-full it-card-border-top it-card-border-top-secondary rounded shadow-sm">
       <div class="it-card-profile-header">
         <div class="it-card-profile-content">
           <h4 class="it-card-profile-name no_toc">
@@ -1142,7 +1142,7 @@ Negli esempi abbiamo utilizzato il tag `h4` per i titoli `.it-card-profile-name`
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-profile it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-profile it-card-height-full rounded shadow-sm">
       <div class="it-card-profile-header">
         <div class="it-card-profile-content">
           <h4 class="it-card-profile-name no_toc">
@@ -1179,7 +1179,7 @@ Negli esempi abbiamo utilizzato il tag `h4` per i titoli `.it-card-profile-name`
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-profile it-card-height-full it-card-border-top it-card-border-top-secondary rounded shadow-sm border">
+    <article class="it-card it-card-profile it-card-height-full it-card-border-top it-card-border-top-secondary rounded shadow-sm">
       <div class="it-card-profile-header">
         <div class="it-card-profile-content">
           <h4 class="it-card-profile-name no_toc">
@@ -1238,7 +1238,7 @@ Negli esempi abbiamo utilizzato il tag `h4` per i titoli `.it-card-profile-name`
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-profile it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-profile it-card-height-full rounded shadow-sm">
       <div class="it-card-profile-header">
         <div class="it-card-profile">
           <h4 class="it-card-profile-name no_toc">
@@ -1257,7 +1257,7 @@ Negli esempi abbiamo utilizzato il tag `h4` per i titoli `.it-card-profile-name`
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-profile it-card-height-full it-card-border-top it-card-border-top-secondary rounded shadow-sm border">
+    <article class="it-card it-card-profile it-card-height-full it-card-border-top it-card-border-top-secondary rounded shadow-sm">
       <div class="it-card-profile-header">
         <div class="it-card-profile">
           <h4 class="it-card-profile-name no_toc">
@@ -1278,7 +1278,7 @@ Negli esempi abbiamo utilizzato il tag `h4` per i titoli `.it-card-profile-name`
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-profile it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-profile it-card-height-full rounded shadow-sm">
       <div class="it-card-profile-header">
         <div class="it-card-profile">
           <h4 class="it-card-profile-name no_toc">
@@ -1313,7 +1313,7 @@ Negli esempi abbiamo utilizzato il tag `h4` per i titoli `.it-card-profile-name`
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-profile it-card-height-full it-card-border-top it-card-border-top-secondary rounded shadow-sm border mb-3">
+    <article class="it-card it-card-profile it-card-height-full it-card-border-top it-card-border-top-secondary rounded shadow-sm mb-3">
       <div class="it-card-profile-header">
         <div class="it-card-profile">
           <h4 class="it-card-profile-name no_toc">
@@ -1385,7 +1385,7 @@ Puoi combinare questa impostazione con le funzionalità del contenitore `.it-car
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-image it-card-height-full rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Argomento Y</a>
@@ -1413,7 +1413,7 @@ Puoi combinare questa impostazione con le funzionalità del contenitore `.it-car
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-image it-card-height-full rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo evento</a>
@@ -1453,7 +1453,7 @@ Puoi combinare questa impostazione con le funzionalità del contenitore `.it-car
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-height-full rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Argomento X</a>
@@ -1489,7 +1489,7 @@ Per inserire l'icona racchiudila in un contenitore `.it-card-banner-icon-wrapper
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-banner rounded shadow-sm border">
+    <article class="it-card it-card-banner rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -1517,7 +1517,7 @@ Per guidare verso un'azione specifica, usa l'elemento `.it-card-footer` per ospi
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-banner rounded shadow-sm border">
+    <article class="it-card it-card-banner rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         Titolo del contenuto
@@ -1538,7 +1538,7 @@ Per guidare verso un'azione specifica, usa l'elemento `.it-card-footer` per ospi
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-banner rounded shadow-sm border">
+    <article class="it-card it-card-banner rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         Titolo del contenuto
@@ -1573,7 +1573,7 @@ Usa le stesse regole delle card inline e inline mini standard per struttura e in
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-banner it-card-inline rounded shadow-sm border">
+    <article class="it-card it-card-banner it-card-inline rounded shadow-sm">
      <!--card first child is all the card content: title (link) + body + footer -->
       <div class="it-card-inline-content">
         <h3 class="it-card-title no_toc">
@@ -1592,7 +1592,7 @@ Usa le stesse regole delle card inline e inline mini standard per struttura e in
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-banner it-card-inline it-card-inline-reverse rounded shadow-sm border">
+    <article class="it-card it-card-banner it-card-inline it-card-inline-reverse rounded shadow-sm">
      <!--card first child is all the card content: title (link) + body + footer -->
       <div class="it-card-inline-content">
         <h3 class="it-card-title no_toc">
@@ -1614,7 +1614,7 @@ Usa le stesse regole delle card inline e inline mini standard per struttura e in
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-banner it-card-inline it-card-inline-mini rounded shadow-sm border">
+    <article class="it-card it-card-banner it-card-inline it-card-inline-mini rounded shadow-sm">
      <!--card first child is all the card content: title (link) + body + footer -->
       <div class="it-card-inline-content">
         <h3 class="it-card-title no_toc">
@@ -1633,7 +1633,7 @@ Usa le stesse regole delle card inline e inline mini standard per struttura e in
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-banner it-card-inline it-card-inline-mini it-card-inline-reverse rounded shadow-sm border">
+    <article class="it-card it-card-banner it-card-inline it-card-inline-mini it-card-inline-reverse rounded shadow-sm">
      <!--card first child is all the card content: title (link) + body + footer -->
       <div class="it-card-inline-content">
         <h3 class="it-card-title no_toc">
@@ -1680,7 +1680,7 @@ Per garantire una buona accessibilità, mantieni un rapporto di contrasto colore
 <div class="row">
   <div class="col-12 col-md-6 col-lg-4 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo h3</a>
       </h3>
@@ -1695,7 +1695,7 @@ Per garantire una buona accessibilità, mantieni un rapporto di contrasto colore
   </div>
   <div class="col-12 col-md-6 col-lg-4 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded shadow border">
+    <article class="it-card rounded shadow">
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo h3</a>
       </h3>
@@ -1710,7 +1710,7 @@ Per garantire una buona accessibilità, mantieni un rapporto di contrasto colore
   </div>
   <div class="col-12 col-md-6 col-lg-4 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded shadow-lg border">
+    <article class="it-card rounded shadow-lg">
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo h3</a>
       </h3>
@@ -1772,7 +1772,7 @@ Le varianti inline delle card hanno proporzioni immagini specifiche su desktop. 
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -1798,7 +1798,7 @@ Le varianti inline delle card hanno proporzioni immagini specifiche su desktop. 
   </div>
 <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -1826,7 +1826,7 @@ Le varianti inline delle card hanno proporzioni immagini specifiche su desktop. 
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -1852,7 +1852,7 @@ Le varianti inline delle card hanno proporzioni immagini specifiche su desktop. 
   </div>
 <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -1892,7 +1892,7 @@ L'elemento footer `.it-card-footer` si allinea verticamente al bordo inferiore c
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-image it-card-height-full rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -1918,7 +1918,7 @@ L'elemento footer `.it-card-footer` si allinea verticamente al bordo inferiore c
   </div>
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-height-full rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -1946,7 +1946,7 @@ Puoi personalizzare il comportamento dei pulsanti nell'area metadati della card 
 <div class="row">
   <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded shadow border">
+    <article class="it-card rounded shadow">
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo dell'evento</a>
       </h3>
@@ -2040,7 +2040,7 @@ Esempio di lista card:
 <ul class="it-card-list row" aria-label="Risultati della ricerca: ">
   <li class="col-12 col-md-6 col-lg-4 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-height-full rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Primo risultato</a>
@@ -2058,7 +2058,7 @@ Esempio di lista card:
   </li>
   <li class="col-12 col-md-6 col-lg-4 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Secondo risultato</a>
@@ -2076,7 +2076,7 @@ Esempio di lista card:
   </li>
   <li class="col-12 col-md-6 col-lg-4 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-height-full rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Terzo risultato</a>
@@ -2094,7 +2094,7 @@ Esempio di lista card:
   </li>
   <li class="col-12 col-md-6 col-lg-4 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Quarto risultato</a>
@@ -2112,7 +2112,7 @@ Esempio di lista card:
   </li>
     <li class="col-12 col-md-6 col-lg-4 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-height-full rounded shadow-sm border">
+    <article class="it-card it-card-height-full rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Quinto risultato</a>
@@ -2130,7 +2130,7 @@ Esempio di lista card:
   </li>
   <li class="col-12 col-md-6 col-lg-4 mb-3 mb-md-4">
     <!--start it-card-->
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Sesto risultato</a>
@@ -2157,7 +2157,7 @@ Solo per piccoli gruppi di card (2-6 card) puoi inoltre usare `.it-card-group` p
 {% capture example %}
 <div>
   <div class="it-card-group">
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo della prima card</a>
       </h3>
@@ -2168,7 +2168,7 @@ Solo per piccoli gruppi di card (2-6 card) puoi inoltre usare `.it-card-group` p
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-10-12">12 ottobre, {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo della seconda card</a>
       </h3>
@@ -2179,7 +2179,7 @@ Solo per piccoli gruppi di card (2-6 card) puoi inoltre usare `.it-card-group` p
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-10-12">12 ottobre, {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo della terza card</a>
       </h3>
@@ -2190,7 +2190,7 @@ Solo per piccoli gruppi di card (2-6 card) puoi inoltre usare `.it-card-group` p
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-10-12">12 ottobre, {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo della quarta card</a>
       </h3>
@@ -2213,7 +2213,7 @@ Usando `.it-card-group-N-cols`, dove modificando `N` si possono ottenere layout 
 {% capture example %}
 <div>
   <div class="it-card-group it-card-group-2-cols">
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <h3 class="it-card-title no_toc">
         <a href="#">Card in due colonne</a>
       </h3>
@@ -2221,7 +2221,7 @@ Usando `.it-card-group-N-cols`, dove modificando `N` si possono ottenere layout 
         <p class="it-card-text">Questo gruppo mostra sempre due colonne su viewport medie e grandi.</p>
       </div>
     </article>
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <h3 class="it-card-title no_toc">
         <a href="#">Card in due colonne</a>
       </h3>
@@ -2241,7 +2241,7 @@ Usando `.it-card-group-center`.
 {% capture example %}  
 <div>
   <div class="it-card-group it-card-group-3-cols it-card-group-center">
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <h3 class="it-card-title no_toc">
         <a href="#">Card centrata</a>
       </h3>
@@ -2249,7 +2249,7 @@ Usando `.it-card-group-center`.
         <p class="it-card-text">Questo gruppo ha le card centrate nella pagina.</p>
       </div>
     </article>
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <h3 class="it-card-title no_toc">
         <a href="#">Card centrata</a>
       </h3>
@@ -2271,7 +2271,7 @@ Le Container Queries sono una tecnologia CSS moderna supportata nella maggior pa
 {% capture example %}
 <div>
   <div class="it-card-group it-card-group-container-aware">
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <h3 class="it-card-title no_toc">
         <a href="#">Card con Container Queries</a>
       </h3>
@@ -2282,7 +2282,7 @@ Le Container Queries sono una tecnologia CSS moderna supportata nella maggior pa
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-10-12">12 ottobre, {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <h3 class="it-card-title no_toc">
         <a href="#">Card con Container Queries</a>
       </h3>
@@ -2293,7 +2293,7 @@ Le Container Queries sono una tecnologia CSS moderna supportata nella maggior pa
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-10-12">12 ottobre, {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <h3 class="it-card-title no_toc">
         <a href="#">Card con Container Queries</a>
       </h3>
@@ -2304,7 +2304,7 @@ Le Container Queries sono una tecnologia CSS moderna supportata nella maggior pa
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-10-12">12 ottobre, {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
-    <article class="it-card rounded shadow-sm border">
+    <article class="it-card rounded shadow-sm">
       <h3 class="it-card-title no_toc">
         <a href="#">Card con Container Queries</a>
       </h3>
@@ -2329,7 +2329,7 @@ Qui puoi esplorare come lo stesso gruppo di card "container-aware" si adatta a d
     <div class="col-12 col-lg-8 mb-4">
       <div class="p-3 bg-light">
         <div class="it-card-group it-card-group-container-aware">
-          <article class="it-card rounded shadow-sm border">
+          <article class="it-card rounded shadow-sm">
             <h3 class="it-card-title no_toc">
               <a href="#">Card in colonna larga</a>
             </h3>
@@ -2337,7 +2337,7 @@ Qui puoi esplorare come lo stesso gruppo di card "container-aware" si adatta a d
               <p class="it-card-text">In questa colonna larga, le card si distribuiscono su più colonne.</p>
             </div>
           </article>
-          <article class="it-card rounded shadow-sm border">
+          <article class="it-card rounded shadow-sm">
             <h3 class="it-card-title no_toc">
               <a href="#">Card in colonna larga</a>
             </h3>
@@ -2345,7 +2345,7 @@ Qui puoi esplorare come lo stesso gruppo di card "container-aware" si adatta a d
               <p class="it-card-text">In questa colonna larga, le card si distribuiscono su più colonne.</p>
             </div>
           </article>
-          <article class="it-card rounded shadow-sm border">
+          <article class="it-card rounded shadow-sm">
             <h3 class="it-card-title no_toc">
               <a href="#">Card in colonna larga</a>
             </h3>
@@ -2359,7 +2359,7 @@ Qui puoi esplorare come lo stesso gruppo di card "container-aware" si adatta a d
     <div class="col-12 col-lg-4 mb-4">
       <div class="p-3 bg-light">
         <div class="it-card-group it-card-group-container-aware">
-          <article class="it-card rounded shadow-sm border">
+          <article class="it-card rounded shadow-sm">
             <h3 class="it-card-title no_toc">
               <a href="#">Card in colonna stretta</a>
             </h3>
@@ -2367,7 +2367,7 @@ Qui puoi esplorare come lo stesso gruppo di card "container-aware" si adatta a d
               <p class="it-card-text">In questa colonna stretta, le card si dispongono su una singola colonna.</p>
             </div>
           </article>
-          <article class="it-card rounded shadow-sm border">
+          <article class="it-card rounded shadow-sm">
             <h3 class="it-card-title no_toc">
               <a href="#">Card in colonna stretta</a>
             </h3>
@@ -2375,7 +2375,7 @@ Qui puoi esplorare come lo stesso gruppo di card "container-aware" si adatta a d
               <p class="it-card-text">In questa colonna stretta, le card si dispongono su una singola colonna.</p>
             </div>
           </article>
-          <article class="it-card rounded shadow-sm border">
+          <article class="it-card rounded shadow-sm">
             <h3 class="it-card-title no_toc">
               <a href="#">Card in colonna stretta</a>
             </h3>
@@ -2462,7 +2462,7 @@ Per migrare le tue card dalle deprecate `.card` alle nuove `.it-card` (v2.16.0) 
 Adesso:
 ```html
 <!-- Card base minimal -->
-<article class="it-card rounded shadow-sm border">
+<article class="it-card rounded shadow-sm">
   <h3 class="it-card-title">
     <a href="#">Titolo del contenuto</a>
   </h3>

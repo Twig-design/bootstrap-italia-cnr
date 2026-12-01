@@ -51,7 +51,7 @@ Il testo è contenuto all'interno di un tag `<p>` e può essere preceduto da un'
   </div>
   <div class="col-12 col-md-6 col-lg-6 my-3 my-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -77,7 +77,7 @@ Il testo è contenuto all'interno di un tag `<p>` e può essere preceduto da un'
   </div>
   <div class="col-12 col-md-6 col-lg-6 my-3 my-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -130,7 +130,7 @@ Se si vuole iniziare con il dimmer disabilitato è necessario utilizzare l'attri
   </div>
   <div class="col-12 col-md-6 col-lg-6 my-3 my-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -156,7 +156,7 @@ Se si vuole iniziare con il dimmer disabilitato è necessario utilizzare l'attri
   </div>
   <div class="col-12 col-md-6 col-lg-6 my-3 my-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -208,7 +208,7 @@ Aggiungendo la classe `.dimmer-primary` al wrapper del dimmer si ottiene una ver
   </div>
   <div class="col-12 col-md-6 col-lg-6 my-3 my-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -234,7 +234,7 @@ Aggiungendo la classe `.dimmer-primary` al wrapper del dimmer si ottiene una ver
   </div>
   <div class="col-12 col-md-6 col-lg-6 my-3 my-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -292,7 +292,7 @@ I pulsanti vanno inseriti in un `<div>` con classi `.dimmer-buttons` e `.bg-dark
   </div>
   <div class="col-12 col-md-6 col-lg-6 my-3 my-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -318,7 +318,7 @@ I pulsanti vanno inseriti in un `<div>` con classi `.dimmer-buttons` e `.bg-dark
   </div>
   <div class="col-12 col-md-6 col-lg-6 my-3 my-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -373,7 +373,7 @@ Aggiungendo la classe `.dimmer-primary` al wrapper del dimmer si ottiene una ver
   </div>
   <div class="col-12 col-md-6 col-lg-6 my-3 my-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>
@@ -399,7 +399,7 @@ Aggiungendo la classe `.dimmer-primary` al wrapper del dimmer si ottiene una ver
   </div>
   <div class="col-12 col-md-6 col-lg-6 my-3 my-md-4">
     <!--start it-card-->
-    <article class="it-card it-card-image rounded shadow-sm border">
+    <article class="it-card it-card-image rounded shadow-sm">
       <!--card first child is the title (link)-->
       <h3 class="it-card-title no_toc">
         <a href="#">Titolo del contenuto</a>

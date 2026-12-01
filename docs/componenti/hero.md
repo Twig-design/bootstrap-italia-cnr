@@ -240,7 +240,7 @@ Aggiungere alla section `.it-hero-wrapper` la classe `.it-bottom-overlapping-con
       <div class="col-12"> <!-- <div class="col-12 col-lg-10 offset-lg-1"> e card-space nel wrapper>-->
          <div class="col-12 mb-3 mb-md-4">
             <!--start it-card-->
-            <article class="it-card rounded shadow border px-5 py-4">
+            <article class="it-card rounded shadow px-5 py-4">
             <!--card first child is the title (link)-->
             <h3 class="it-card-title no_toc h4">
                Titolo del contenuto

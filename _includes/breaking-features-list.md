@@ -216,7 +216,7 @@ Per migrare le tue card dalle deprecate `.card` alle nuove `.it-card` (v2.16.0) 
 Adesso:
 ```html
 <!-- Card base minimal -->
-<article class="it-card rounded shadow-sm border">
+<article class="it-card rounded shadow-sm">
   <h3 class="it-card-title">
     <a href="#">Titolo del contenuto</a>
   </h3>

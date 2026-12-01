@@ -206,7 +206,7 @@ Per aggiungere una serie di card all'interno di una Section si consiglia di util
       <div class="row gy-3">
         <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
           <!--start it-card-->
-          <article class="it-card it-card-image rounded shadow-sm border">
+          <article class="it-card it-card-image rounded shadow-sm">
             <!--card first child is the title (link)-->
             <h3 class="it-card-title no_toc">
               <a href="#">Titolo del contenuto</a>
@@ -232,7 +232,7 @@ Per aggiungere una serie di card all'interno di una Section si consiglia di util
         </div>
         <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
           <!--start it-card-->
-          <article class="it-card it-card-image rounded shadow-sm border">
+          <article class="it-card it-card-image rounded shadow-sm">
             <!--card first child is the title (link)-->
             <h3 class="it-card-title no_toc">
               <a href="#">Titolo del contenuto</a>
