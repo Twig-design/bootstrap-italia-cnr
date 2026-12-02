@@ -642,14 +642,17 @@
     }
   }
 
-  // Card inline "rounded": raggio molto ampio (150px) sull'angolo in basso dell'immagine (Figma CNR).
+  // Card inline "rounded": raggio molto ampio (150px) sull'angolo in basso a sinistra (Figma CNR).
   // Solo da md in su, come il layout inline.
   &.it-card-inline-rounded {
     @include media-breakpoint-up(md) {
-      // Immagine a sinistra: la card ha bottom-left 150px, gli altri angoli standard.
-      // L'immagine segue la curva grazie all'overflow hidden della card.
+      // Immagine a sinistra: card e immagine hanno bottom-left 150px, gli altri angoli standard
       &.it-card-inline.it-card-image:not(.it-card-inline-reverse) {
         border-radius: var(--#{$prefix}card-border-radius) var(--#{$prefix}card-border-radius) var(--#{$prefix}card-border-radius) 150px;
+
+        .it-card-image-wrapper {
+          border-radius: var(--#{$prefix}card-border-radius-inner) 0 0 150px;
+        }
       }
 
       // Immagine a destra: la card resta standard, solo l'immagine ha bottom-left 150px
