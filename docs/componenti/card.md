@@ -415,6 +415,74 @@ Per invertire solamente l'ordine visivo tra destra e sinistra, applica la classe
 </div>
 {% endcapture %}{% include example.html content=example %}
 
+#### Card inline rounded
+
+Per dare maggiore evidenza all'immagine puoi usare la variante rounded: l'immagine laterale ha un raggio molto ampio (semicerchio) e il bordo della card lo segue sullo stesso lato. Si ottiene aggiungendo la classe `.it-card-inline-rounded` alla card inline con immagine. La variante è attiva solo da `md` in su: su mobile l'immagine torna in alto con lo stile standard.
+
+{% comment %}Example name: Card inline rounded{% endcomment %}
+{% capture example %}
+<div class="row">
+  <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
+    <!--start it-card-->
+    <article class="it-card it-card-inline it-card-inline-rounded it-card-image">
+      <!--card first child is all the card content: title (link) + body + footer -->
+      <div class="it-card-inline-content">
+        <h3 class="it-card-title no_toc">
+          <a href="#">Titolo del contenuto</a>
+        </h3>
+        <div class="it-card-body">
+          <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
+        </div>
+        <footer class="it-card-footer">
+          <div class="it-card-taxonomy">
+            <a href="#" class="it-card-category it-card-link"><span class="visually-hidden">Categoria correlata: </span>Categoria</a>
+          </div>
+          <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
+        </footer>
+      </div>
+      <!--card second child is the image (optional)-->
+      <div class="it-card-image-wrapper">
+        <div class="ratio ratio-1x1">
+          <figure class="figure img-full">
+            <img src="https://picsum.photos/seed/nature/800/600" alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto.">
+          </figure>
+        </div>
+      </div>
+    </article>
+    <!--end it-card-->
+  </div>
+  <div class="col-12 col-md-6 col-lg-6 mb-3 mb-md-4">
+    <!--start it-card-->
+    <article class="it-card it-card-inline it-card-inline-rounded it-card-inline-reverse it-card-image">
+      <!--card first child is all the card content: title (link) + body + footer -->
+      <div class="it-card-inline-content">
+        <h3 class="it-card-title no_toc">
+          <a href="#">Titolo del contenuto</a>
+        </h3>
+        <div class="it-card-body">
+          <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
+        </div>
+        <footer class="it-card-footer">
+          <div class="it-card-taxonomy">
+            <a href="#" class="it-card-category it-card-link"><span class="visually-hidden">Categoria correlata: </span>Categoria</a>
+          </div>
+          <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
+        </footer>
+      </div>
+      <!--card second child is the image (optional)-->
+      <div class="it-card-image-wrapper">
+        <div class="ratio ratio-1x1">
+          <figure class="figure img-full">
+            <img src="https://picsum.photos/seed/nature/800/600" alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto.">
+          </figure>
+        </div>
+      </div>
+    </article>
+    <!--end it-card-->
+  </div>
+</div>
+{% endcapture %}{% include example.html content=example %}
+
 #### Card inline mini
 
 Usa la variante mini delle card orizzontali per raggruppare in poco spazio card editoriali con contenuti correlati secondari. In ragione di ciò, la card mini non ha il corpo `.it-card-body` e il footer `.it-card-footer` è visibile solo se presente. La dimensione del titolo è ridotta tramite la classe `h4` per adattarsi a questo layout.
