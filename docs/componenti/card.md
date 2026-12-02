@@ -417,7 +417,7 @@ Per invertire solamente l'ordine visivo tra destra e sinistra, applica la classe
 
 #### Card inline rounded
 
-Per dare maggiore evidenza all'immagine puoi usare la variante rounded: l'immagine laterale ha un raggio molto ampio (semicerchio) e il bordo della card lo segue sullo stesso lato. Si ottiene aggiungendo la classe `.it-card-inline-rounded` alla card inline con immagine. La variante è attiva solo da `md` in su: su mobile l'immagine torna in alto con lo stile standard.
+Per dare maggiore evidenza all'immagine puoi usare la variante rounded: l'angolo in basso a sinistra ha un raggio molto ampio (50%). Con l'immagine a sinistra il bordo della card segue la stessa curva, mentre con l'immagine a destra (`.it-card-inline-reverse`) la card resta standard e solo l'immagine ha l'angolo arrotondato. Si ottiene aggiungendo la classe `.it-card-inline-rounded` alla card inline con immagine. La variante è attiva solo da `md` in su: su mobile l'immagine torna in alto con lo stile standard.
 
 {% comment %}Example name: Card inline rounded{% endcomment %}
 {% capture example %}
