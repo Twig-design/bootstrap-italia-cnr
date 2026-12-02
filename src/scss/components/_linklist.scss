@@ -53,6 +53,11 @@
   .list-item {
     font-size: var(--#{$prefix}linklist-item-font-size);
     line-height: var(--#{$prefix}linklist-item-line-height);
+
+    // Mobile: font size ridotta (14px)
+    @include media-breakpoint-down(md) {
+      font-size: var(--#{$prefix}label-font-size-s);
+    }
   }
 
   .list-item {

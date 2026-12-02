@@ -878,8 +878,11 @@ Fascia opzionale sotto la navigazione principale. Usa i [pulsanti con icona]({{ 
 <div class="it-header-audience-wrapper">
   <div class="container-xxl">
     <div class="it-header-audience-content">
-      <span class="it-header-audience-label">Esplora come:</span>
-      <div class="it-header-audience-pills">
+      <button class="it-header-audience-label" type="button" data-bs-toggle="collapse" data-bs-target="#docsHeaderAudiencePills" aria-expanded="false" aria-controls="docsHeaderAudiencePills">
+        <span>Esplora come:</span>
+        <svg class="icon" aria-hidden="true"><use href="{{site.baseurl}}/dist/svg/sprites.svg#it-expand"></use></svg>
+      </button>
+      <div class="it-header-audience-pills collapse" id="docsHeaderAudiencePills">
         <div class="dropdown">
           <button class="btn btn-primary btn-xs btn-icon" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="docs-audience-cittadinanza">
             <svg class="icon icon-xs" aria-hidden="true"><use href="{{site.baseurl}}/dist/svg/sprites.svg#it-user"></use></svg>
