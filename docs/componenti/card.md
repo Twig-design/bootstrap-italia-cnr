@@ -75,6 +75,12 @@ Esempio base con immagine, descrizione e data:
 La card usa l'elemento **semantico** `article`, con un titolo (`.it-card-title`) come primo figlio.   
 Consigliamo di implementare il titolo come elemento cliccabile principale, evitando di distribuire collegamenti in tutta la card.
 
+Per i titoli che richiedono maggiore evidenza (es. card hero o banner), aggiungi la classe `.it-card-title-lg`: il titolo passa da 28px (heading/3) a 40px (heading/1).
+
+```html
+<h3 class="it-card-title it-card-title-lg">Titolo grande</h3>
+```
+
 {% capture callout %}
 
 #### Accessibilità titoli
