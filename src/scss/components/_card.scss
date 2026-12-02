@@ -646,18 +646,22 @@
   // Solo da md in su, come il layout inline.
   &.it-card-inline-rounded {
     @include media-breakpoint-up(md) {
-      // Immagine a sinistra: card e immagine hanno bottom-left 150px, gli altri angoli standard
+      // Immagine a sinistra: card 24 24 24 150, immagine 24 24 0 150
       &.it-card-inline.it-card-image:not(.it-card-inline-reverse) {
         border-radius: var(--#{$prefix}card-border-radius) var(--#{$prefix}card-border-radius) var(--#{$prefix}card-border-radius) 150px;
 
         .it-card-image-wrapper {
-          border-radius: var(--#{$prefix}card-border-radius-inner) 0 0 150px;
+          border-radius: var(--#{$prefix}card-border-radius-inner) var(--#{$prefix}card-border-radius-inner) 0 150px;
         }
       }
 
-      // Immagine a destra: la card resta standard, solo l'immagine ha bottom-left 150px
-      &.it-card-inline.it-card-image.it-card-inline-reverse .it-card-image-wrapper {
-        border-radius: 0 0 0 150px;
+      // Immagine a destra: card 24 24 0 24, immagine 24 24 0 150
+      &.it-card-inline.it-card-image.it-card-inline-reverse {
+        border-radius: var(--#{$prefix}card-border-radius) var(--#{$prefix}card-border-radius) 0 var(--#{$prefix}card-border-radius);
+
+        .it-card-image-wrapper {
+          border-radius: var(--#{$prefix}card-border-radius-inner) var(--#{$prefix}card-border-radius-inner) 0 150px;
+        }
       }
     }
   }
