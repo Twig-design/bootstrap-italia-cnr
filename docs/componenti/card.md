@@ -1558,6 +1558,32 @@ Usa la variante banner per presentare una sezione principale del sito, un serviz
 
 Per inserire l'icona racchiudila in un contenitore `.it-card-banner-icon-wrapper` a seguire l’elemento titolo, l’ordine di visualizzazione viene invertito in automatico.
 
+Al posto dell'icona puoi usare un'immagine logo (es. per i portali o i dipartimenti): inserisci un `<img>` nello stesso contenitore `.it-card-banner-icon-wrapper`. Il logo viene ridimensionato automaticamente con altezza pari alle icone grandi (64px) mantenendo le proporzioni.
+
+{% comment %}Example name: Card banner con logo{% endcomment %}
+{% capture example %}
+<div class="row">
+  <div class="col-12 col-md-4 col-lg-4 mb-3 mb-md-4">
+    <!--start it-card-->
+    <article class="it-card it-card-banner rounded shadow-sm">
+      <!--card first child is the title (link)-->
+      <h3 class="it-card-title no_toc">
+        <a href="#">Titolo del portale</a>
+      </h3>
+      <!--card second child is the logo (optional)-->
+      <div class="it-card-banner-icon-wrapper">
+        <img src="{{ site.baseurl }}/docs/assets/img/icons/cnr_logo.png" alt="Logo CNR">
+      </div>
+      <!--card body content-->
+      <div class="it-card-body">
+        <p class="it-card-subtitle">Sottotitolo del portale</p>
+      </div>
+    </article>
+    <!--end it-card-->
+  </div>
+</div>
+{% endcapture %}{% include example.html content=example %}
+
 {% comment %}Example name: Card banner{% endcomment %}
 {% capture example %}
 <div class="row">
@@ -1733,13 +1759,13 @@ Alcune classi e codice HTML utile a personalizzare le card.
 
 ### Bordi e ombre
 
-La configurazione base delle card prevede un bordo (`.border`) e un'ombra leggera (`.shadow-sm`).
+La card ha di default un bordo sottile (1px, colore `#F2F7FE`) e un'ombra leggera, senza bisogno di classi aggiuntive.
 Per aumentare la separazione visiva dal contesto, puoi utilizzare ombre più evidenti:
 
 - `.shadow` - ombra media
 - `.shadow-lg` - ombra pronunciata
 
-Quando utilizzi ombre più evidenti, puoi rimuovere il bordo se la distinzione dallo sfondo è sufficientemente chiara.
+Quando utilizzi ombre più evidenti, puoi rimuovere il bordo con la classe `.border-0` se la distinzione dallo sfondo è sufficientemente chiara.
 
 {% capture callout %}
 

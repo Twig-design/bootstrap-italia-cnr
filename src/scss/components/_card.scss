@@ -224,20 +224,20 @@
     }
   }
 
+  // Card subtitle or event timeframe
+  .it-card-subtitle {
+    margin-bottom: 10px; // spaziatura tra sottotitolo e contenuto (Figma CNR)
+    color: var(--#{$prefix}color-text-primary-hover); // #0059B3 (Figma CNR)
+    font-size: 20px; // heading/5 (Figma CNR)
+    font-weight: var(--#{$prefix}font-weight-solid); // 600
+    line-height: 24px;
+    letter-spacing: 0;
+  }
+
   // Card body and content
   .it-card-body {
     flex: 1 1 auto;
     color: var(--#{$prefix}card-text-color);
-
-    // Card subtitle or event timeframe
-    .it-card-subtitle {
-      margin-bottom: 10px; // spaziatura tra sottotitolo e contenuto (Figma CNR)
-      color: var(--#{$prefix}color-text-primary-hover); // #0059B3 (Figma CNR)
-      font-size: 20px; // heading/5 (Figma CNR)
-      font-weight: var(--#{$prefix}font-weight-solid); // 600
-      line-height: 24px;
-      letter-spacing: 0;
-    }
 
     // Card description
     .it-card-text {
@@ -514,6 +514,14 @@
 
     .it-card-banner-icon-wrapper {
       order: -1;
+
+      // Logo/immagine al posto dell'icona (card portali): dimensioni come icon-xl
+      img {
+        width: auto;
+        max-width: 100%;
+        height: var(--#{$prefix}icon-size-xl); // 64px
+        object-fit: contain;
+      }
     }
 
     .it-card-footer {
