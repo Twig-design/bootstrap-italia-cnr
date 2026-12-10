@@ -282,6 +282,15 @@
     padding-right: 0; // reset padding when using image variant
   }
 
+  // Card con sola immagine: l'immagine copre tutta la card, senza strisce vuote in basso
+  &.it-card-image:has(> .it-card-image-wrapper:last-child) {
+    padding-bottom: 0;
+
+    .it-card-image-wrapper {
+      margin-bottom: 0;
+    }
+  }
+
   // Card with height 100%
   &.it-card-height-full {
     height: 100%;
@@ -502,10 +511,6 @@
 
     @include media-breakpoint-up(lg) {
       padding: var(--#{$prefix}spacing-xl);
-    }
-
-    .it-card-title {
-      margin-bottom: 0;
     }
 
     .it-card-body .it-card-subtitle {

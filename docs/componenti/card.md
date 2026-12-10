@@ -336,6 +336,29 @@ Per indicare l'autore del contenuto, usa l'elemento semantico `address` con clas
 </div>
 {% endcapture %}{% include example.html content=example %}
 
+#### Card con sola immagine
+
+Per una card che mostra solo un'immagine (es. accesso a una galleria o a una sezione illustrata), usa la variante immagine senza altri contenuti: l'immagine occupa l'intera card.
+
+{% comment %}Example name: Card con sola immagine{% endcomment %}
+{% capture example %}
+<div class="row">
+  <div class="col-12 col-md-6 col-lg-4 mb-3 mb-md-4">
+    <!--start it-card-->
+    <article class="it-card it-card-image it-card-height-full rounded shadow-sm">
+      <!--card content is only the image-->
+      <div class="it-card-image-wrapper">
+        <div class="ratio ratio-16x9">
+          <figure class="figure img-full">
+            <img src="https://picsum.photos/seed/city/800/600" alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto.">
+          </figure>
+        </div>
+      </div>
+    </article>
+    <!--end it-card-->
+  </div>
+</div>
+{% endcapture %}{% include example.html content=example %}
 
 ### Card inline
 
