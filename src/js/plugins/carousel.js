@@ -83,6 +83,33 @@ const CONFIGS = {
       },
     },
   },
+  'it-carousel-landscape-abstract-five-cols-arrow-visible': {
+    type: 'slide',
+    perPage: 1,
+    gap: 24,
+    padding: { left: 0, right: 0 },
+    arrows: true,
+    breakpoints: {
+      768: {
+        perPage: 2,
+        gap: 24,
+        padding: { left: 0, right: 0 },
+        arrows: true,
+      },
+      992: {
+        perPage: 3,
+        gap: 24,
+        padding: { left: 0, right: 0 },
+        arrows: true,
+      },
+      1200: {
+        perPage: 5,
+        gap: 24,
+        padding: { left: 0, right: 0 },
+        arrows: true,
+      },
+    },
+  },
   'it-big-img': {
     type: 'loop',
     perPage: 1,
