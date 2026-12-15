@@ -629,7 +629,7 @@ $utilities: map.merge(
           'bg-opacity': 1,
         ),
         values: map.merge(
-            $utilities-bg-colors,
+            map.remove($utilities-bg-colors, 'dark'),
             (
               'transparent': transparent,
             )

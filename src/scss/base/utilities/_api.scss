@@ -52,3 +52,10 @@
     }
   }
 }
+
+// .bg-dark senza !important: permette di sovrascrivere lo sfondo con regole custom
+// (es. sezioni con sfondo personalizzato sulle pagine).
+.bg-dark {
+  --#{$prefix}bg-opacity: 1;
+  background-color: rgba(var(--#{$prefix}dark-rgb), var(--#{$prefix}bg-opacity));
+}
