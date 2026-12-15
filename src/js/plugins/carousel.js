@@ -43,19 +43,19 @@ const CONFIG_DEFAULT = {
 const CONFIGS = {
   'it-carousel-landscape-abstract-three-cols': {
     type: 'slide',
-    perPage: 3,
+    perPage: 1,
     gap: 24,
     padding: { left: 0, right: 0 },
     arrows: false,
     breakpoints: {
       768: {
-        perPage: 1,
+        perPage: 2,
         gap: 24,
-        padding: { left: 0, right: 0 },
+        padding: { left: 40, right: 40 },
         arrows: false,
       },
       992: {
-        perPage: 2,
+        perPage: 3,
         gap: 24,
         padding: { left: 40, right: 40 },
         arrows: false,
@@ -64,19 +64,19 @@ const CONFIGS = {
   },
   'it-carousel-landscape-abstract-three-cols-arrow-visible': {
     type: 'slide',
-    perPage: 3,
+    perPage: 1,
     gap: 24,
     padding: { left: 0, right: 0 },
     arrows: true,
     breakpoints: {
       768: {
-        perPage: 1,
+        perPage: 2,
         gap: 24,
         padding: { left: 40, right: 40 },
         arrows: true,
       },
       992: {
-        perPage: 2,
+        perPage: 3,
         gap: 24,
         padding: { left: 40, right: 40 },
         arrows: true,
@@ -133,19 +133,19 @@ const CONFIGS = {
   },
   'it-standard-image': {
     type: 'loop',
-    perPage: 3,
+    perPage: 1,
     gap: 24,
-    padding: { left: 48, right: 48 },
+    padding: { left: 0, right: 0 },
     arrows: false,
     breakpoints: {
       768: {
-        perPage: 1,
+        perPage: 2,
         gap: 24,
         padding: { left: 40, right: 40 },
         arrows: false,
       },
       992: {
-        perPage: 2,
+        perPage: 3,
         gap: 24,
         padding: { left: 48, right: 48 },
         arrows: false,
@@ -175,25 +175,25 @@ const CONFIGS = {
   },
   'it-calendar-wrapper': {
     type: 'slide',
-    perPage: 4,
+    perPage: 1,
     gap: 0,
     padding: { left: 0, right: 0 },
     arrows: false,
     breakpoints: {
       560: {
-        perPage: 1,
+        perPage: 2,
         gap: 0,
         padding: { left: 24, right: 24 },
         arrows: false,
       },
       768: {
-        perPage: 2,
+        perPage: 3,
         gap: 0,
-        padding: { left: 0, right: 0 },
+        padding: { left: 24, right: 24 },
         arrows: false,
       },
       992: {
-        perPage: 3,
+        perPage: 4,
         gap: 0,
         padding: { left: 0, right: 0 },
         arrows: false,
