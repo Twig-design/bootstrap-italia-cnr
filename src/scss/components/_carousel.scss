@@ -139,8 +139,9 @@
     }
   }
 
-  // Three cols with arrows
-  &.it-carousel-landscape-abstract-three-cols-arrow-visible {
+  // Three/five cols with arrows
+  &.it-carousel-landscape-abstract-three-cols-arrow-visible,
+  &.it-carousel-landscape-abstract-five-cols-arrow-visible {
     .splide__arrows {
       position: absolute;
       top: 50%;
@@ -287,7 +288,8 @@
     }
 
     // Divider
-    &.it-carousel-landscape-abstract-three-cols-arrow-visible {
+    &.it-carousel-landscape-abstract-three-cols-arrow-visible,
+    &.it-carousel-landscape-abstract-five-cols-arrow-visible {
       .lined_slide {
         &:after {
           position: absolute;
@@ -310,7 +312,8 @@
       }
     }
 
-    &.it-carousel-landscape-abstract-three-cols-arrow-visible .splide__arrows {
+    &.it-carousel-landscape-abstract-three-cols-arrow-visible .splide__arrows,
+    &.it-carousel-landscape-abstract-five-cols-arrow-visible .splide__arrows {
       right: calc(-1 * var(--#{$prefix}carousel-arrow-offset));
       left: calc(-1 * var(--#{$prefix}carousel-arrow-offset));
     }
