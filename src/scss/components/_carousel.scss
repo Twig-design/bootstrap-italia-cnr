@@ -16,8 +16,8 @@
 //
 
 .it-carousel-wrapper {
-  --#{$prefix}carousel-arrow-size: var(--#{$prefix}spacing-xl); // Controls the arrow button size, using spacing tokens.
-  --#{$prefix}carousel-arrow-icon-size: var(--#{$prefix}spacing-s); // Controls the arrow icon size, using spacing tokens
+  --#{$prefix}carousel-arrow-size: var(--#{$prefix}spacing-m); // 24px sotto lg: pari all'offset, così non copre le card (Figma CNR)
+  --#{$prefix}carousel-arrow-icon-size: var(--#{$prefix}spacing-xs); // 12px sotto lg
   --#{$prefix}carousel-arrow-background: var(--#{$prefix}color-background-primary); // Controls the arrow button background, using color tokens
   --#{$prefix}carousel-arrow-icon-color: var(--#{$prefix}color-text-inverse); // Controls the arrow icon color, using color tokens
   --#{$prefix}carousel-arrow-offset: var(--#{$prefix}spacing-m); // Controls the arrow offset from the carousel edges, using spacing tokens
@@ -232,6 +232,8 @@
   .it-carousel-wrapper {
     --#{$prefix}carousel-heading-padding-inline: var(--#{$prefix}spacing-xs);
     --#{$prefix}carousel-arrow-offset: var(--#{$prefix}spacing-xxl);
+    --#{$prefix}carousel-arrow-size: var(--#{$prefix}spacing-xl); // 40px da lg in su (offset 48px)
+    --#{$prefix}carousel-arrow-icon-size: var(--#{$prefix}spacing-s); // 16px da lg in su
 
     // Landscape abstract
     &.it-carousel-landscape-abstract {
