@@ -142,6 +142,12 @@
   // Three/five cols with arrows
   &.it-carousel-landscape-abstract-three-cols-arrow-visible,
   &.it-carousel-landscape-abstract-five-cols-arrow-visible {
+    // Riduce la larghezza degli offset laterali delle frecce: essendo posizionate a -offset
+    // e il wrapper essendo centrato (margin: 0 auto), restano dentro lo schermo.
+    width: calc(100% - (2 * var(--#{$prefix}carousel-arrow-offset)));
+    margin-right: auto;
+    margin-left: auto;
+
     .splide__arrows {
       position: absolute;
       top: 50%;
