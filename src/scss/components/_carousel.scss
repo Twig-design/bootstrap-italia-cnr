@@ -29,7 +29,7 @@
   --#{$prefix}carousel-heading-border-color: var(--#{$prefix}color-border-subtle); // Controls the heading border color, using color tokens
   --#{$prefix}carousel-landscape-card-spacing: var(--#{$prefix}spacing-xxl); // Controls the landscape card body spacing, using spacing tokens
   --#{$prefix}carousel-pagination-dot-size: 1rem; // Controls the dot size for carousel pagination, using spacing tokens
-  --#{$prefix}carousel-pagination-dot-color: var(--#{$prefix}color-background-subtle); // Controls the dot color for carousel pagination.
+  --#{$prefix}carousel-pagination-dot-color: #aad1f8; // Dot inattivo: azzurro chiaro primary-200 (Figma CNR)
   --#{$prefix}carousel-pagination-spacing: var(--#{$prefix}spacing-m); // Controls the spacing around pagination dots, using spacing tokens
   --#{$prefix}carousel-track-padding-top: var(--#{$prefix}spacing-m); // Controls the track top padding, using spacing tokens.
 }
@@ -179,7 +179,11 @@
         }
 
         &[disabled] {
-          --#{$prefix}carousel-arrow-background: var(--#{$prefix}color-background-disabled);
+          --#{$prefix}carousel-arrow-background: var(--#{$prefix}color-border-subtle);
+
+          svg {
+            fill: var(--#{$prefix}color-icon-disabled); // Figma: freccia grigia su cerchio chiaro
+          }
         }
       }
     }
