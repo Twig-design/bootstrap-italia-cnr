@@ -22,7 +22,7 @@ $btn-close-white-filter: invert(1) grayscale(100%) brightness(200%) !default;
 .btn {
   --#{$prefix}btn-background: transparent; // Controls the background for the button.
   --#{$prefix}btn-border-color: transparent; // Controls the border color for the button.
-  --#{$prefix}btn-border-radius: var(--#{$prefix}radius-smooth); // Controls the border radius for the button, using radius tokens.
+  --#{$prefix}btn-border-radius: var(--#{$prefix}radius-btn); // Controls the border radius for the button, using radius tokens.
   --#{$prefix}btn-border-size: 0; // Controls the border size for the button.
   --#{$prefix}btn-disabled-opacity: 0.5; // Controls the opacity for disabled buttons.
   --#{$prefix}btn-font-family: var(--#{$prefix}font-sans); // Controls the font family for the button, using font tokens.
