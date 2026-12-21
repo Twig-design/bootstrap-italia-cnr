@@ -179,6 +179,27 @@ const CONFIGS = {
       },
     },
   },
+  'it-carousel-landscape-abstract-arrow-visible': {
+    type: 'slide',
+    perPage: 1,
+    gap: 24,
+    padding: { left: 0, right: 0 },
+    arrows: true,
+    breakpoints: {
+      768: {
+        perPage: 1,
+        gap: 24,
+        padding: { left: 0, right: 0 },
+        arrows: true,
+      },
+      992: {
+        perPage: 1,
+        gap: 24,
+        padding: { left: 24, right: 24 },
+        arrows: true,
+      },
+    },
+  },
   'it-calendar-wrapper': {
     type: 'slide',
     perPage: 4,
