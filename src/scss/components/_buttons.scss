@@ -416,7 +416,8 @@ a.btn-outline {
     --#{$prefix}btn-background: var(--#{$prefix}color-background-inverse);
 
     &:hover {
-      --#{$prefix}btn-background: color-mix(in srgb, var(--#{$prefix}color-background-inverse) 85%, black);
+      --#{$prefix}btn-background: var(--#{$prefix}color-btn-primary-hover);
+      --#{$prefix}btn-text-color: var(--#{$prefix}color-text-inverse);
     }
 
     &:active {
