@@ -1713,6 +1713,30 @@ Il colore del fondo è personalizzabile con la variabile `--bsi-card-banner-medi
 </div>
 {% endcapture %}{% include example.html content=example %}
 
+#### Card banner full
+
+Per un banner pieno senza immagine — messaggi istituzionali, call to action o blocchi riepilogativi — usa la classe `.it-card-banner-full`. Il contenuto resta centrato su un fondo sfumato primario; il padding verticale è di 72px (48px orizzontali) e si riduce a 24px su mobile.
+
+Il colore del fondo è personalizzabile con la variabile `--bsi-card-banner-full-background`.
+
+{% comment %}Example name: Card banner full{% endcomment %}
+{% capture example %}
+<div class="row">
+  <div class="col-12 mb-3 mb-md-4">
+    <!--start it-card-->
+    <article class="it-card it-card-banner-full rounded-brand-lg shadow-sm text-center">
+      <h2 class="it-card-title text-white mb-3">Unità Relazioni con il Pubblico</h2>
+      <!--card body content-->
+      <div class="it-card-body">
+        <p class="it-card-text text-white mb-0">L'Unità Relazioni con il Pubblico raccoglie tutti i suggerimenti, reclami, elogi e quesiti inoltrati.</p>
+      </div>
+      <a class="btn btn-primary mt-5" href="#">Suggerimenti, reclami, elogi, quesiti</a>
+    </article>
+    <!--end it-card-->
+  </div>
+</div>
+{% endcapture %}{% include example.html content=example %}
+
 #### Card banner inline
 
 Per disporre le card banner in orizzontale, usa la classe `.it-card-inline` e raccogli tutti i contenuti di testo e interattivi in un contenitore `.it-card-inline-content`.

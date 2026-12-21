@@ -572,6 +572,26 @@
     }
   }
 
+  // Banner pieno senza immagine (Figma CNR): contenuto centrato su fondo sfumato,
+  // adatto a messaggi istituzionali, CTA e blocco ricapiti.
+  &.it-card-banner-full {
+    --#{$prefix}card-banner-full-background: linear-gradient(90deg, var(--#{$prefix}color-background-primary) 50%, #000f1f 100%);
+    --#{$prefix}card-banner-full-padding-y: 72px;
+
+    position: relative;
+    overflow: hidden;
+    padding: var(--#{$prefix}card-banner-full-padding-y) var(--#{$prefix}spacing-xxl); // 72px 48px
+    background: var(--#{$prefix}card-banner-full-background) !important; // vince su .bg-dark
+
+    &.text-center > .btn {
+      align-self: center;
+    }
+
+    @include media-breakpoint-down(sm) {
+      padding: var(--#{$prefix}spacing-m); // 24px
+    }
+  }
+
   &.it-card-inline .it-card-inline-content,
   &.it-card-inline-mini .it-card-inline-content {
     display: flex;
