@@ -143,6 +143,23 @@ Gli stili definiti da Bootstrap Italia utilizzano un naming consistente con i te
 {% endfor %}
 {% endcapture %}{% include example.html content=example %}
 
+### Chip attiva
+
+Aggiungi la classe `.active` per ottenere una chip "full": sfondo pieno del colore primario e testo bianco, utile per indicare una selezione (es. filtri attivi). Se la chip è un toggle, comunica lo stato con l'attributo `aria-pressed`.
+
+{% comment %}Example name: Chip attiva{% endcomment %}
+{% capture example %}
+<div class="chip chip-primary active">
+  <span class="chip-label">Attiva</span>
+</div>
+<div class="chip chip-primary">
+  <span class="chip-label">Standard</span>
+</div>
+<a class="chip chip-primary active" href="#" aria-pressed="true">
+  <span class="chip-label">Filtro attivo</span>
+</a>
+{% endcapture %}{% include example.html content=example %}
+
 ## Chip Disabilitata
 
 Aggiungendo la classe `.chip-disabled` al contenitore e l'attributo `disabled` al `<button>` si ottiene una chip disabilitata.

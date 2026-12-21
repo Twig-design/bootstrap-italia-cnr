@@ -134,6 +134,14 @@
     --#{$prefix}chip-border-color: var(--#{$prefix}color-border-warning);
   }
 
+  // Stato attivo (full): sfondo pieno del colore primario e testo bianco,
+  // per evidenziare una chip selezionata (es. filtri attivi)
+  &.active {
+    --#{$prefix}chip-background-color: var(--#{$prefix}color-background-primary);
+    --#{$prefix}chip-border-color: var(--#{$prefix}color-background-primary);
+    --#{$prefix}chip-text-color: var(--#{$prefix}color-text-inverse);
+  }
+
   // State disabled
   &.chip-disabled {
     --#{$prefix}chip-background-color: var(--#{$prefix}color-background-disabled);
