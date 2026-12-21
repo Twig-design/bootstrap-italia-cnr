@@ -430,6 +430,74 @@ Usa le varianti di card editoriale inline (orizzontali).
 </div>
 {% endcapture %}{% include example.html content=example %}
 
+### Card editoriali inline a una colonna con frecce
+
+Per mostrare una card editoriale inline alla volta con frecce di navigazione laterali — ad esempio un blocco "in evidenza" — usa la classe `it-carousel-landscape-abstract-arrow-visible`. È la variante con frecce di `it-carousel-landscape-abstract` (una slide per pagina).
+
+{% comment %}Example name: Card inline a una colonna con frecce{% endcomment %}
+{% capture example %}
+<div class="it-carousel-wrapper it-carousel-landscape-abstract-arrow-visible splide" data-bs-carousel-splide>
+  <div class="splide__track">
+    <ul class="splide__list">
+      <li class="splide__slide">
+        <div class="it-single-slide-wrapper p-2">
+          <article class="it-card it-card-inline it-card-inline-rounded it-card-image rounded shadow-sm">
+            <div class="it-card-inline-content">
+              <h3 class="it-card-title it-card-title-lg no_toc">
+                <a href="#">Titolo del contenuto editoriale</a>
+              </h3>
+              <div class="it-card-body">
+                <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
+              </div>
+              <footer class="it-card-footer">
+                <div class="it-card-taxonomy">
+                  <a href="#" class="it-card-category it-card-link"><span class="visually-hidden">Categoria correlata: </span>Categoria</a>
+                </div>
+                <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
+              </footer>
+            </div>
+            <div class="it-card-image-wrapper">
+              <div class="ratio ratio-16x9">
+                <figure class="figure img-full">
+                  <img src="https://picsum.photos/seed/city/800/600" alt="">
+                </figure>
+              </div>
+            </div>
+          </article>
+        </div>
+      </li>
+      <li class="splide__slide">
+        <div class="it-single-slide-wrapper p-2">
+          <article class="it-card it-card-inline it-card-inline-rounded it-card-image rounded shadow-sm">
+            <div class="it-card-inline-content">
+              <h3 class="it-card-title it-card-title-lg no_toc">
+                <a href="#">Secondo contenuto editoriale</a>
+              </h3>
+              <div class="it-card-body">
+                <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
+              </div>
+              <footer class="it-card-footer">
+                <div class="it-card-taxonomy">
+                  <a href="#" class="it-card-category it-card-link"><span class="visually-hidden">Categoria correlata: </span>Categoria</a>
+                </div>
+                <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
+              </footer>
+            </div>
+            <div class="it-card-image-wrapper">
+              <div class="ratio ratio-16x9">
+                <figure class="figure img-full">
+                  <img src="https://picsum.photos/seed/city/800/600" alt="">
+                </figure>
+              </div>
+            </div>
+          </article>
+        </div>
+      </li>
+    </ul>
+  </div>
+</div>
+{% endcapture %}{% include example.html content=example %}
+
 ### Card editoriali con immagine in alto
 
 **Classi da applicare**:
