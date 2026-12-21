@@ -1683,6 +1683,36 @@ Per guidare verso un'azione specifica, usa l'elemento `.it-card-footer` per ospi
 </div>
 {% endcapture %}{% include example.html content=example %}
 
+#### Card banner media
+
+Per un banner editoriale con immagine decorativa ancorata in alto a destra, usa la classe `.it-card-banner-media`. Il contenuto testuale e le azioni restano a sinistra su un fondo sfumato primario; l'immagine (classe `.tr-img`, ultimo elemento della card) viene ritagliata con l'angolo brand in basso a sinistra e occupa al massimo metà larghezza. Su mobile l'immagine si sposta in basso, larga quanto la card.
+
+Il colore del fondo è personalizzabile con la variabile `--bsi-card-banner-media-background`.
+
+{% comment %}Example name: Card banner media{% endcomment %}
+{% capture example %}
+<div class="row">
+  <div class="col-12 mb-3 mb-md-4">
+    <!--start it-card-->
+    <article class="it-card it-card-banner-media rounded-brand-lg shadow-sm">
+      <!--card first child is all the text content-->
+      <div class="row">
+        <div class="col-12 col-md-6 col-lg-5">
+          <h2 class="it-card-title text-white mb-3">Titolo del contenuto</h2>
+          <div class="it-card-body">
+            <p class="it-card-text text-white mb-4">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
+            <a class="btn btn-primary" href="#">Azione primaria</a>
+          </div>
+        </div>
+      </div>
+      <!--card second child is the decorative image-->
+      <img src="https://picsum.photos/seed/nature/800/600" class="tr-img" alt="">
+    </article>
+    <!--end it-card-->
+  </div>
+</div>
+{% endcapture %}{% include example.html content=example %}
+
 #### Card banner inline
 
 Per disporre le card banner in orizzontale, usa la classe `.it-card-inline` e raccogli tutti i contenuti di testo e interattivi in un contenitore `.it-card-inline-content`.

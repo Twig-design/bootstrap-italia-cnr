@@ -535,6 +535,44 @@
     }
   }
 
+  // Banner editoriale con media a destra (Figma CNR): contenuto a sinistra su fondo
+  // sfumato, immagine decorativa (.tr-img) ancorata in alto a destra con angolo brand.
+  &.it-card-banner-media {
+    --#{$prefix}card-banner-media-background: linear-gradient(90deg, var(--#{$prefix}color-background-primary) 50%, #000f1f 100%);
+    --#{$prefix}card-banner-media-radius: 150px; // angolo brand in basso a sinistra dell'immagine
+
+    position: relative;
+    overflow: hidden;
+    padding: var(--#{$prefix}spacing-xxl); // 48px
+    background: var(--#{$prefix}card-banner-media-background) !important; // vince su .bg-dark
+
+    > .tr-img {
+      position: absolute;
+      top: 0;
+      right: 0;
+      max-width: 50%;
+      max-height: 90%;
+      border-bottom-left-radius: var(--#{$prefix}card-banner-media-radius);
+    }
+
+    @include media-breakpoint-down(md) {
+      > .tr-img {
+        position: static;
+        width: 100%;
+        max-width: none;
+        max-height: none;
+        margin-top: var(--#{$prefix}spacing-m); // 24px
+        border-top-left-radius: var(--#{$prefix}spacing-m);
+        border-top-right-radius: var(--#{$prefix}spacing-m);
+        border-bottom-left-radius: 0;
+      }
+    }
+
+    @include media-breakpoint-down(sm) {
+      padding: var(--#{$prefix}spacing-m); // 24px
+    }
+  }
+
   &.it-card-inline .it-card-inline-content,
   &.it-card-inline-mini .it-card-inline-content {
     display: flex;
