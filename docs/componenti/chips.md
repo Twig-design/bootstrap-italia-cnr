@@ -160,6 +160,20 @@ Aggiungi la classe `.active` per ottenere una chip "full": sfondo pieno del colo
 </a>
 {% endcapture %}{% include example.html content=example %}
 
+### Chip interattiva
+
+Le chip realizzate come `<button>` o `<div>` (es. filtri o toggle) mostrano il cursore di testo come le altre. Aggiungi la classe `.chip-pointer` per mostrare il cursore a mano e segnalare l'interattività.
+
+{% comment %}Example name: Chip interattiva{% endcomment %}
+{% capture example %}
+<button type="button" class="chip chip-primary chip-pointer">
+  <span class="chip-label">Filtro</span>
+</button>
+<button type="button" class="chip chip-primary chip-pointer active" aria-pressed="true">
+  <span class="chip-label">Filtro attivo</span>
+</button>
+{% endcapture %}{% include example.html content=example %}
+
 ## Chip Disabilitata
 
 Aggiungendo la classe `.chip-disabled` al contenitore e l'attributo `disabled` al `<button>` si ottiene una chip disabilitata.
